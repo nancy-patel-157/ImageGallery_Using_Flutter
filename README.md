@@ -1,4 +1,4 @@
-# mse2exam
+IMAGE_GALLERY
 
 A new Flutter project.
 
